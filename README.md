@@ -97,6 +97,7 @@
 | 87  | Trees                | Symmetric Tree                                          | Recursive Mirror Comparison             |
 | 88  | Trees                | Vertical Order Traversal of a Binary Tree (Hard)        | DFS + Sort by (col, row, value)         |
 | 89  | Trees/BFS            | Maximum Width of Binary Tree                            | BFS with Heap-Style Indexes             |
+| 90  | Trees                | Construct Binary Tree from Preorder and Inorder Traversa| Recursion + Inorder Index Map           |
 
 
 ## About Me
@@ -106,7 +107,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 89/ 100 Days Complete 🔥
+**Current Progress:** 90/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
