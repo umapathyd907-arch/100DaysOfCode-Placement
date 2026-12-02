@@ -100,6 +100,7 @@
 | 90  | Trees                | Construct Binary Tree from Preorder and Inorder Traversa| Recursion + Inorder Index Map           |
 | 91  | Trees                | Subtree of Another Tree                                 | Same Tree Check at Every Node           |
 | 92  | Dynamic Programming  | Longest Common Subsequence                              | 2D String DP                            |
+| 93  | Trees/BFS            | All Nodes Distance K in Binary Tree                     | Parent Map + BFS                        |
 
 
 ## About Me
@@ -109,7 +110,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 92/ 100 Days Complete 🔥
+**Current Progress:** 93/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
