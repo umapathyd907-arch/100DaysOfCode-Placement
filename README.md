@@ -102,6 +102,7 @@
 | 92  | Dynamic Programming  | Longest Common Subsequence                              | 2D String DP                            |
 | 93  | Trees/BFS            | All Nodes Distance K in Binary Tree                     | Parent Map + BFS                        |
 | 94  | Trees/BFS            | Amount of Time for Binary Tree to Be Infected           | Parent Map + BFS                        |
+| 95  | Trees                | Count Complete Tree Nodes                               | Perfect Subtree Shortcut                |
 
 
 ## About Me
@@ -111,7 +112,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 94/ 100 Days Complete 🔥
+**Current Progress:** 95/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
