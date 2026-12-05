@@ -103,6 +103,7 @@
 | 93  | Trees/BFS            | All Nodes Distance K in Binary Tree                     | Parent Map + BFS                        |
 | 94  | Trees/BFS            | Amount of Time for Binary Tree to Be Infected           | Parent Map + BFS                        |
 | 95  | Trees                | Count Complete Tree Nodes                               | Perfect Subtree Shortcut                |
+| 96  | Trees                | Construct Binary Tree from Preorder and Postorder Traver| Recursion + Postorder Index Map         |
 
 
 ## About Me
@@ -112,7 +113,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 95/ 100 Days Complete 🔥
+**Current Progress:** 96/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
