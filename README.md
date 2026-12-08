@@ -106,6 +106,7 @@
 | 96  | Trees                | Construct Binary Tree from Preorder and Postorder Traver| Recursion + Postorder Index Map         |
 | 97  | Trees                | Construct Binary Tree from Inorder and Postorder Traver | Recursion + Inorder Index Map (Right)   |
 | 98  | Trees/Design         | Serialize and Deserialize Binary Tree (Hard)            | Preorder with Null Markers              |
+| 99  | Trees                | Flatten Binary Tree to Linked List                      | In-Place Rewiring (Morris-style)        |
 
 
 ## About Me
@@ -115,7 +116,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 98/ 100 Days Complete 🔥
+**Current Progress:** 99/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
