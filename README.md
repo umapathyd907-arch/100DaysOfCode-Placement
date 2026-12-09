@@ -117,7 +117,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 99/ 100 Days Complete 🔥
+**Current Progress:** 100/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
