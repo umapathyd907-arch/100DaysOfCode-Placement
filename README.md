@@ -107,6 +107,7 @@
 | 97  | Trees                | Construct Binary Tree from Inorder and Postorder Traver | Recursion + Inorder Index Map (Right)   |
 | 98  | Trees/Design         | Serialize and Deserialize Binary Tree (Hard)            | Preorder with Null Markers              |
 | 99  | Trees                | Flatten Binary Tree to Linked List                      | In-Place Rewiring (Morris-style)        |
+| 100 | Trees/BST            | Search in a Binary Search Tree                          | BST Property Walk                       |
 
 
 ## About Me
