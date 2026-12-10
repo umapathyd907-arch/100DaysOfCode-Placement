@@ -108,6 +108,7 @@
 | 98  | Trees/Design         | Serialize and Deserialize Binary Tree (Hard)            | Preorder with Null Markers              |
 | 99  | Trees                | Flatten Binary Tree to Linked List                      | In-Place Rewiring (Morris-style)        |
 | 100 | Trees/BST            | Search in a Binary Search Tree                          | BST Property Walk                       |
+| 101 | Trees/BST            | Insert into a Binary Search Tree                        | Walk Search Path, Attach Leaf           | 
 
 
 ## About Me
@@ -117,7 +118,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 100/ 100 Days Complete 🔥
+**Current Progress:** 101/ 100 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming

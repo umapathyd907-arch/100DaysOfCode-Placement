@@ -1,0 +1,31 @@
+// LeetCode #701 - Insert into a Binary Search Tree
+// https://leetcode.com/problems/insert-into-a-binary-search-tree/
+
+class Solution {
+    public TreeNode insertIntoBST(TreeNode root, int val) {
+        TreeNode node = new TreeNode(val);
+
+        if (root == null) {
+            return node;
+        }
+
+        TreeNode curr = root;
+        while (true) {
+            if (val < curr.val) {
+                if (curr.left == null) {
+                    curr.left = node;
+                    break;
+                }
+                curr = curr.left;
+            } else {
+                if (curr.right == null) {
+                    curr.right = node;
+                    break;
+                }
+                curr = curr.right;
+            }
+        }
+
+        return root;
+    }
+}
