@@ -110,6 +110,7 @@
 | 100 | Trees/BST            | Search in a Binary Search Tree                          | BST Property Walk                       |
 | 101 | Trees/BST            | Insert into a Binary Search Tree                        | Walk Search Path, Attach Leaf           |
 | 102 | Trees/BST            | Delete Node in a BST                                    | Three Cases + Inorder Successor         |
+| 103 | Trees/BST            | Kth Smallest Element in a BST (Revision)                | Recursive Inorder with Counter          |
 
 
 ## About Me
@@ -119,7 +120,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 102/ 200 Days Complete 🔥
+**Current Progress:** 103/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming

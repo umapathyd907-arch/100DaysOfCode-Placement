@@ -1,0 +1,34 @@
+// LeetCode #230 - Kth Smallest Element in a BST (Revision of Day 71, recursive approach)
+// https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+
+class Solution {
+    private int count;
+    private int result;
+
+    public int kthSmallest(TreeNode root, int k) {
+        count = k;
+        result = -1;
+        inorder(root);
+        return result;
+    }
+
+    private void inorder(TreeNode node) {
+        if (node == null || count == 0) {
+            return;
+        }
+
+        inorder(node.left);
+
+        if (count == 0) {
+            return;
+        }
+
+        count--;
+        if (count == 0) {
+            result = node.val;
+            return;
+        }
+
+        inorder(node.right);
+    }
+}
