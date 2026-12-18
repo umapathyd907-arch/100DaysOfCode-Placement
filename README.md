@@ -115,8 +115,8 @@
 | 105 | Trees/BST            | Minimum Absolute Difference in BST                      | Inorder with Previous Value             |
 | 106 | Trees/Design         | Binary Search Tree Iterator                             | Controlled Inorder with Stack           |
 | 107 | Trees/BST            | Two Sum IV - Input is a BST                             | DFS + HashSet                           |
-| 108     | Trees/BST |     Recover Binary Search Tree | Inorder + Find Out-of-Order Pair | |
-
+| 108 | Trees/BST            | Recover Binary Search Tree                              | Inorder + Find Out-of-Order Pair        |
+| 109 | Trees/Stack          | Maximum Binary Tree                                     | Recursion on Max / Monotonic Stack      |
 
 ## About Me
 
@@ -125,7 +125,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 108/ 200 Days Complete 🔥
+**Current Progress:** 109/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
