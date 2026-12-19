@@ -117,6 +117,7 @@
 | 107 | Trees/BST            | Two Sum IV - Input is a BST                             | DFS + HashSet                           |
 | 108 | Trees/BST            | Recover Binary Search Tree                              | Inorder + Find Out-of-Order Pair        |
 | 109 | Trees/Stack          | Maximum Binary Tree                                     | Recursion on Max / Monotonic Stack      |
+| 110 | Trees                | Count Good Nodes in Binary Tree                         | DFS Carrying Path Maximum               |
 
 ## About Me
 
@@ -125,7 +126,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 109/ 200 Days Complete 🔥
+**Current Progress:** 110/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
