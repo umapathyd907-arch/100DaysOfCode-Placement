@@ -118,6 +118,7 @@
 | 108 | Trees/BST            | Recover Binary Search Tree                              | Inorder + Find Out-of-Order Pair        |
 | 109 | Trees/Stack          | Maximum Binary Tree                                     | Recursion on Max / Monotonic Stack      |
 | 110 | Trees                | Count Good Nodes in Binary Tree                         | DFS Carrying Path Maximum               |
+| 111 | Trees                | Path Sum                                                | DFS Subtracting from Target             |
 
 ## About Me
 
@@ -126,7 +127,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 110/ 200 Days Complete 🔥
+**Current Progress:** 111/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
