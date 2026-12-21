@@ -119,6 +119,7 @@
 | 109 | Trees/Stack          | Maximum Binary Tree                                     | Recursion on Max / Monotonic Stack      |
 | 110 | Trees                | Count Good Nodes in Binary Tree                         | DFS Carrying Path Maximum               |
 | 111 | Trees                | Path Sum                                                | DFS Subtracting from Target             |
+| 112 | Trees | Minimum Depth of Binary Tree | DFS with One-Child Cases | |
 
 ## About Me
 
@@ -127,7 +128,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 111/ 200 Days Complete 🔥
+**Current Progress:** 112/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
