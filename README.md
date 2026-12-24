@@ -122,6 +122,7 @@
 | 112 | Trees                | Minimum Depth of Binary Tree                            | DFS with One-Child Cases                |
 | 113 | Trees                | Populating Next Right Pointers in Each Node             | Walk Level Using next Pointers          |
 | 114 | Trees/Backtracking   | Path Sum II                                             | DFS + Backtracking with Path List       |
+| 115 | Trees/Prefix Sum     | Path Sum III                                            | Prefix Sum + HashMap on Path            |
 ## About Me
 
 
@@ -129,7 +130,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 114/ 200 Days Complete 🔥
+**Current Progress:** 115/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
