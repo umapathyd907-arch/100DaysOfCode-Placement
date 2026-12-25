@@ -123,6 +123,7 @@
 | 113 | Trees                | Populating Next Right Pointers in Each Node             | Walk Level Using next Pointers          |
 | 114 | Trees/Backtracking   | Path Sum II                                             | DFS + Backtracking with Path List       |
 | 115 | Trees/Prefix Sum     | Path Sum III                                            | Prefix Sum + HashMap on Path            |
+| 116 | Trees                | Maximum Sum BST in Binary Tree (Hard)                   | Postorder with Subtree Summary          |
 ## About Me
 
 
@@ -130,7 +131,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 115/ 200 Days Complete 🔥
+**Current Progress:** 116/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
