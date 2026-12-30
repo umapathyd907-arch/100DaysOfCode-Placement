@@ -126,6 +126,7 @@
 | 116 | Trees                | Maximum Sum BST in Binary Tree (Hard)                   | Postorder with Subtree Summary          |
 | 117 | Graphs/Backtracking  | All Paths From Source to Target                         | DFS + Backtracking on a DAG             |
 | 118 | Trees/Greedy         | Binary Tree Cameras (Hard)                              | Greedy Bottom-Up with 3 States          |
+| 119 | Graphs/Union-Find    | Find if Path Exists in Graph                            | Union-Find (BFS alternative)            |
 
 ## About Me
 
@@ -134,7 +135,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 118/ 200 Days Complete 🔥
+**Current Progress:** 119/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
