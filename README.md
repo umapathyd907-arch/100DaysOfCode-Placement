@@ -127,6 +127,7 @@
 | 117 | Graphs/Backtracking  | All Paths From Source to Target                         | DFS + Backtracking on a DAG             |
 | 118 | Trees/Greedy         | Binary Tree Cameras (Hard)                              | Greedy Bottom-Up with 3 States          |
 | 119 | Graphs/Union-Find    | Find if Path Exists in Graph                            | Union-Find (BFS alternative)            |
+| 120 | Graphs/DFS           | Keys and Rooms                                          | DFS Reachability from Room 0            |
 
 ## About Me
 
@@ -135,7 +136,7 @@
 
 ISE student preparing for placements. This repository tracks my daily DSA practice using Java.
 
-**Current Progress:** 119/ 200 Days Complete 🔥
+**Current Progress:** 120/ 200 Days Complete 🔥
 
 **Focus Areas:**
 * Java Programming
